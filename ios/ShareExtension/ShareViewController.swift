@@ -1,8 +1,8 @@
 //
 //  ShareViewController.swift
-//  Share Extension
+//  ShareExtension
 //
-//  Created by Julian on 12/1/25.
+//  Created by Julian on 12/2/25.
 //
 
 import UIKit
